@@ -25,13 +25,7 @@ An end-to-end machine learning project that predicts used-car resale prices in t
 - **Machine Learning:** Scikit-learn, XGBoost
 - **Visualization:** Matplotlib
 
-## Visualizations
-- **Model Comparison:**
-  ![Model Comparison](images/model_comparison.png)
-- **Predicted vs. Actual Prices:**
-  ![Predicted vs Actual](images/predicted_vs_actual.png)
-- **Feature Importance:**
-  ![Feature Importance](images/feature_importance.png)
+
 
 ## How to Run Locally
 ```bash
